@@ -1,0 +1,14 @@
+{
+  "name": "scholar-print-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js",
+    "build": "node scripts/build.mjs"
+  }
+}
